@@ -1,0 +1,109 @@
+/* =VARIABLES CSS (ROOT)= */
+:root {
+    --color-primary: #ff00d4;
+    --color-secondary: #ffbb00;
+    --color-bg: #00f7ff;
+    --color-text: #000000;
+    --color-card: #f00808;
+
+    --radius: 12px;
+}
+/* =ESTILOS GENERALES= */
+*{
+  box-sizing: border-box;
+}
+
+/* =BODY= */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color:blueviolet;
+    color:violet;
+    background-image:url(Lirios.jpg) ;
+}
+
+/* =HEADER= */
+.header {
+    background-color:deeppink;
+    color: black;
+    text-align: center;
+    padding: 2rem;
+    /* =FONDO IMG= */
+    background-image: url('Regalo.avif'); /* Ruta de tu imagen */
+    background-size:contain;           /* Cubre todo el área */
+    background-position:center top;      /* Centra la imagen */
+    background-repeat: no-repeat;     /* Evita que se repita */
+    background-attachment: fixed;     /* Fija el fondo al hacer scroll */
+    margin: 0;
+    height: 25vh;                  /* Altura completa de la ventana, REVISAR AJUSTES EN MOVILES (15vh)*/
+}
+
+.header h1 {
+    margin-bottom: 0.5rem;
+}
+
+/* =CONTENEDOR PRINCIPAL= */
+.container {
+    max-width:500px;
+    margin: auto;
+    padding: 2rem;
+
+    /* Flexbox vertical */
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* =TARJETAS (BOX MODEL)= */
+.card {
+    background-color: #ea899a; opacity: 0.85;
+    padding: 1.5rem;
+    border-radius: var(--radius);
+
+    /* Sombra */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+    margin-top: 0;
+    color: black;
+    text-align: center;
+}
+
+.card p{
+    text-align: center;
+    color:black;
+}
+
+/* =BOTONES= */
+button {
+    padding: 0.7rem 1.2rem;
+    border: none;
+    border-radius: var(--radius);
+    background-color:fuchsia;
+    color: black;
+    font-size: 1rem;
+    cursor: pointer;
+    display: block;
+    width: fit-content;
+    margin: 2rem auto;
+    display: inline;
+}
+
+button:hover {
+    background-color: chartreuse;
+}
+
+a{text-decoration: none;
+    font-weight: normal;
+color: rebeccapurple;
+}
+ 
+/* =IMAGENES= */
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    margin: auto;
+}
